@@ -1,16 +1,26 @@
 = Projects and Platforms
 
-== Sync
+== Push
 
-=== Sync Server
+=== Server
 
-* https://github.com/aerogear/aerogear-sync-server
-* https://github.com/aerogear/aerogear-nodejs-sync-server
+* https://github.com/aerogear/aerogear-unifiedpush-server/[AeroGear Unified Push Server]
 
-=== Sync Client libraries
+=== Client libraries
 
-* 
+==== Officially supported
 
-=== Sync Example/Cookbook apps
+* http://github.com/aerogear/aerogear-android-push/[Android]
+* http://github.com/aerogear/aerogear-ios-push/[iOS]
+* http://github.com/aerogear/aerogear-cordova-push/[Cordova]
+* http://github.com/aerogear/aerogear-windows-push[Windows]
 
-* 
+==== Unofficially supported
+
+* http://github.com/aerogear/aerogear-titanium-push[Titanium]
+* http://github.com/aerogear/aerogear-unified-push-php-client[PHP]
+
+=== Example/Cookbook apps
+
+* https://github.com/aerogear/aerogear-android-cookbook/tree/master/HelloPush/[Android]
+* https://github.com/aerogear/aerogear-ios-cookbook/tree/master/UnifiedPushHelloWorld/[iOS]
