@@ -1,6 +1,16 @@
 = Projects and Platforms
 
-== Sync Repos
+== Sync
+
+=== Sync Server
 
 * https://github.com/aerogear/aerogear-sync-server
 * https://github.com/aerogear/aerogear-nodejs-sync-server
+
+=== Sync Client libraries
+
+* 
+
+=== Sync Example/Cookbook apps
+
+* 
