@@ -13,6 +13,7 @@
 * http://github.com/aerogear/aerogear-android-push/[Android]
 * http://github.com/aerogear/aerogear-ios-push/[iOS]
 * http://github.com/aerogear/aerogear-cordova-push/[Cordova]
+* http://github.com/aerogear/aerogear-unifiedpush-nodejs-client[NodeJS]
 * http://github.com/aerogear/aerogear-windows-push[Windows]
 
 ==== Unofficially supported
