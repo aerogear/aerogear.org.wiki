@@ -1,0 +1,6 @@
+= Projects and Platforms
+
+== Sync Repos
+
+* https://github.com/aerogear/aerogear-sync-server
+* https://github.com/aerogear/aerogear-nodejs-sync-server
